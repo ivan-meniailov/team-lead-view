@@ -1,0 +1,2 @@
+# API types Claude Code writes beside a plugin it loads from a local folder; not part of the plugin.
+.claude-plugin/types/

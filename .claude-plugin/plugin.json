@@ -1,0 +1,46 @@
+{
+  "name": "team-lead-view",
+  "displayName": "Team Lead View",
+  "version": "0.1.0",
+  "description": "Team Lead View keeps a team lead's terminal on the conversation with Claude: each tool call is one dim row (or none) and its result stays hidden until ctrl+o; scheduled, background-task, teammate and other-session messages fold the same way; a summary block of what Claude wrote between tool calls is drawn with its full text; teammate idle notifications are kept out of the model's input (a setting).",
+  "author": {
+    "name": "menaylov-ctrl"
+  },
+  "license": "MIT",
+  "engines": {
+    "claude-code": ">=2.1.346"
+  },
+  "homepage": "https://github.com/menaylov-ctrl/team-lead-view",
+  "repository": "https://github.com/menaylov-ctrl/team-lead-view",
+  "keywords": [
+    "terminal",
+    "agent-teams",
+    "team-lead",
+    "tool-calls",
+    "compact"
+  ],
+  "userConfig": {
+    "dropIdleNotifications": {
+      "type": "boolean",
+      "title": "Drop teammate idle notifications",
+      "description": "Consume a teammate's idle notification before it reaches the model. The model then never reads it, nor any final text of the teammate it carries.",
+      "default": true
+    },
+    "userTools": {
+      "type": "string",
+      "title": "Tools drawn whole",
+      "description": "Comma-separated tool names whose call and result rows the engine draws as usual, and any run of calls that holds one, e.g. \"AskUserQuestion, ExitPlanMode\". Spaces around names are trimmed and empty items dropped; an empty value folds every tool.",
+      "default": "AskUserQuestion, ExitPlanMode"
+    },
+    "rows": {
+      "type": "string",
+      "title": "Folded rows",
+      "description": "dim: each tool call and each scheduled, task, teammate or other-session message is one dim line (a run of calls, one line per call). hidden: they are not drawn at all, a failed call included; ctrl+o still brings the engine's rows back.",
+      "options": [
+        "dim",
+        "hidden"
+      ],
+      "default": "dim"
+    }
+  }
+}
