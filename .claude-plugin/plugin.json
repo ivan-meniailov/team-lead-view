@@ -1,17 +1,17 @@
 {
   "name": "team-lead-view",
   "displayName": "Team Lead View",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Team Lead View keeps a team lead's terminal on the conversation with Claude: each tool call is one dim row (or none) and its result stays hidden until ctrl+o; scheduled, background-task, teammate and other-session messages fold the same way; a summary block of what Claude wrote between tool calls is drawn with its full text; teammate idle notifications are kept out of the model's input (a setting).",
   "author": {
-    "name": "menaylov-ctrl"
+    "name": "ivan-meniailov"
   },
   "license": "MIT",
   "engines": {
     "claude-code": ">=2.1.346"
   },
-  "homepage": "https://github.com/menaylov-ctrl/team-lead-view",
-  "repository": "https://github.com/menaylov-ctrl/team-lead-view",
+  "homepage": "https://github.com/ivan-meniailov/team-lead-view",
+  "repository": "https://github.com/ivan-meniailov/team-lead-view",
   "keywords": [
     "terminal",
     "agent-teams",

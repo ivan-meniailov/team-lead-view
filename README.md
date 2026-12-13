@@ -126,7 +126,7 @@ validate` lists `$.ui.resolve` as its one call on the engine.
 1. Open Claude Code.
 2. In the box where you type to Claude, paste this line and press Enter:
    ```
-   /plugin marketplace add menaylov-ctrl/team-lead-view
+   /plugin marketplace add ivan-meniailov/team-lead-view
    ```
 3. Then paste this line and press Enter:
    ```
